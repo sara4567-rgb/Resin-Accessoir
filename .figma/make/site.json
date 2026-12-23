@@ -1,0 +1,10 @@
+{
+  "description": "Explore luxury handmade resin jewelry, customize original designs, view immersive 3D pieces, and discover the artistry and techniques behind each creation.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
